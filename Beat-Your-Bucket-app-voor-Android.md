@@ -26,5 +26,7 @@ opgevraagd kunnen worden en in de app gebruikt kunnen worden.
 ## Hoe gaat de app er uit komen te zien?
 
 ![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/Bucketscreen.png)
+
+
 Dit is een eerste grove design. Er kan dus nog wat aan veranderd worden. De bedoeling is dat vrijdag het definitieve design wordt geplaatst.
 

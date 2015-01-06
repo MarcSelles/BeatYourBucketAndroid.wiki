@@ -21,7 +21,7 @@ Bestaande bucketlists zouden opgehaald moeten worden uit de server. Vervolgens k
 
 De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de app. De
 ontwikkelaars van BYB zijn bezig met het maken van een API. Daarmee zal de benodigde data
-opgevraagd kunnen worden en in de app gebruikt kunnen worden.
+opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
 
 ## Hoe gaat de app er uit komen te zien?
 
@@ -30,3 +30,19 @@ opgevraagd kunnen worden en in de app gebruikt kunnen worden.
 
 Dit is een eerste grove design. Er kan dus nog wat aan veranderd worden. De bedoeling is dat vrijdag het definitieve design wordt geplaatst.
 
+## Welke verschillende delen komen er in de app?
+
+Allereerst moet er ingelogd kunnen worden door middel van Facebook. Hierdoor kan de gebruiker zijn account op.
+Vervolgens komt het bucketlist deel, waarbij bucketlists geselecteerd worden,scores bekeken worden en challenges bekeken of toegevoegd worden. Ten slot komt het voltooi deel. De gebruiker zal door middel van zijn mobiel makkelijk het bewijs kunnen uploaden en hiervoor zijn punten ontvangen.
+
+## Hoe wordt er gewerkt?
+
+Door middel van Eclipse zal de Android app gemaakt worden. Hierbij wordt de programmeertaal Java gebruikt.
+
+## Wat zijn mogelijke problemen?
+
+Aangezien de API van Beat Your Bucket in de maak is, zal deze pas later gebruikt kunnen worden. Daarom ligt de focus eerst op de andere delen, zoals bijvoorbeeld het inloggen via Facebook.
+
+## Wat voor vergelijkbare materialen zijn er te vinden?
+
+To-do apps zijn iets wat vergelijkbaar, maar aangezien de design van de Beat Your Bucket app zal aansluiten bij de site zal hier niet te veel naar worden gekeken.

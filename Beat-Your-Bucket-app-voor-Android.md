@@ -22,6 +22,11 @@ Bestaande bucketlists zouden opgehaald moeten worden uit de server. Vervolgens k
 De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de app. De
 ontwikkelaars van BYB zijn bezig met het maken van een API. Daarmee zal de benodigde data
 opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
+De data die momenteel in de database gebruikt worden zijn de volgende:
+![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/database.png)
+
+
+Hierbij moet wel opgemerkt worden dat nog niet duidelijk is of ook daadwerkelijk al deze data gebruikt zal worden. Friendships zal er bijvoorbeeld misschien uitgelaten worden, maar hierover zullen de oprichters nog beslissen.
 
 ## Hoe gaat de app er uit komen te zien?
 

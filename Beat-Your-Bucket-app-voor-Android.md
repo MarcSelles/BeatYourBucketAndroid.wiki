@@ -23,6 +23,7 @@ De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de 
 ontwikkelaars van BYB zijn bezig met het maken van een API. Daarmee zal de benodigde data
 opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
 De data die momenteel in de database gebruikt worden zijn de volgende:
+
 ![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/database.png)
 
 

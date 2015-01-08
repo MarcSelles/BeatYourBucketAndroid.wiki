@@ -33,6 +33,12 @@ Hierbij moet wel opgemerkt worden dat nog niet duidelijk is of ook daadwerkelijk
 
 ![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/schets.jpg)
 
+Op het home-scherm zijn foto's of beschrijvingen te zien van afgeronde challenges uit je bucketlists. Een soort newsfeed. Onder zijn 3 knoppen zichtbaar, waarbij de middelste de home-pagina is en daarom al ingedrukt is. Met de linkerknop kom je naar je bucketlist overzicht en met de rechterknop naar je profiel.
+
+Op de bucketlist overzicht pagina kun je een bucketlist uitkiezen waar je informatie van wilt hebben. Op deze bucketlist pagina zijn de challenges te zien die nog gedaan moeten worden. Bovenaan kun je ook naar de voltooide challenges en de stand in de bucketlist.
+
+Op de profiel pagina is je profielfoto te zien met je naam en de mogelijkheid om uit te loggen. Deze pagina is expres simpel gehouden, zodat alleen de noodzakelijke informatie te zien is. Het aanpassen van de profielinformatie kan mogelijk ook nog worden gedaan, maar dit zal als een extra worden beschouwd voor dit project.
+
 ## Welke verschillende delen komen er in de app?
 
 Allereerst moet er ingelogd kunnen worden door middel van Facebook. Hierdoor kan de gebruiker zijn account op.

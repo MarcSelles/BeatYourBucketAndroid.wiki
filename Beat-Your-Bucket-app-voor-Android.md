@@ -43,3 +43,11 @@ Aangezien de API van Beat Your Bucket in de maak is, zal deze pas later gebruikt
 ## Wat voor vergelijkbare materialen zijn er te vinden?
 
 To-do apps zijn iets wat vergelijkbaar, maar aangezien de design van de Beat Your Bucket app zal aansluiten bij de site zal hier niet te veel naar worden gekeken.
+
+## Welke verschillende soorten classes worden er gebruikt?
+
+De classes die gebruikt gaan worden zijn:
+- Users
+- Bucketlists
+- Challenges (subclass Bucketlists)
+- Completed chalenges (subclass Challenges)

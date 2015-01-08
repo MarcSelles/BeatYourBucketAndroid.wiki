@@ -47,7 +47,10 @@ To-do apps zijn iets wat vergelijkbaar, maar aangezien de design van de Beat You
 ## Welke verschillende soorten classes worden er gebruikt?
 
 De classes die gebruikt gaan worden zijn:
-- Users
-- Bucketlists
-- Challenges (subclass Bucketlists)
-- Completed chalenges (subclass Challenges)
+- User
+- Bucketlist
+- Challenge (subclass Bucketlist)
+- Completed challenge (subclass Challenge)
+
+De User omvat de informatie van de gebruiker. Dit zijn de gegevens die door middel van Facebook bemachtigd zijn.
+Een bucketlist bestaat uit een aantal challenges. Deze challenges zijn vervolgens gescheiden tussen wel en niet afgerond. Wanneer er een completed challenge is, bevat deze informatie over hoe de challenge gehaald is, door middel van een tekst of een foto.

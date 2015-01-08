@@ -27,9 +27,6 @@ opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens
 
 ![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/schets.jpg)
 
-
-Dit is een eerste grove design. Er kan dus nog wat aan veranderd worden. De bedoeling is dat vrijdag het definitieve design wordt geplaatst.
-
 ## Welke verschillende delen komen er in de app?
 
 Allereerst moet er ingelogd kunnen worden door middel van Facebook. Hierdoor kan de gebruiker zijn account op.

@@ -14,3 +14,11 @@ Activiteiten:
 - Tabs afgemaakt
 - Fragments begonnen
 - Database begonnen
+
+### Woensdag 14 Januari
+
+Nog bezig met Fragments. Er is nu door middel van php code data uit de database gehaald. Alleen moet deze nog wel in de app komen. Echter heb ik door ziekte niet veel kunnen doen vandaag.
+
+Activiteiten:
+- Fragments verder
+- Data van database gehaald

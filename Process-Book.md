@@ -5,3 +5,12 @@ Na het hele weekend te hebben gezeten aan de navigatie door middel van de Action
 Activiteiten:
 - Verwijderen Actionbar
 - Tabhost aanmaken
+
+### Dinsdag 13 Januari
+
+Tabs onderaan het scherm is gelukt. Hierdoor moest er echter wel gebruik gemaakt worden van Fragments. Deze zijn bijna af. Ook is er een begin gemaakt aan het toegang krijgen tot de database.
+
+Activiteiten:
+- Tabs afgemaakt
+- Fragments begonnen
+- Database begonnen

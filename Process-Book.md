@@ -22,3 +22,10 @@ Nog bezig met Fragments. Er is nu door middel van php code data uit de database 
 Activiteiten:
 - Fragments verder
 - Data van database gehaald
+
+### Donderdag 15 Januari
+
+De Fragments zijn werkend, alleen moeten er nog Fragments ontstaan wanneer een lijst ingedrukt wordt. Verder kon ik opnieuw niet veel doen door ziekte.
+
+Activiteiten:
+- Fragments bijna af

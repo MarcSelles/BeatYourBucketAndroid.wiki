@@ -45,3 +45,11 @@ Werk ingehaald. Bij drukken op item wordt er een nieuwe tab aangemaakt voor chal
 Activiteiten:
 - Tabs aangemaakt
 - Aan ListView gezeten
+
+### Zondag 18 Januari
+
+Opnieuw werk ingemaakt. Er zijn weer queries gemaakt om de juiste data te verkrijgen. Daarnaast geprobeerd de ListView op te lossen, wat niet lukt. Ook is er nog een nieuw probleem ontdekt dat je, na een bucket gekozen te hebben, overlap krijgt als een tab ingedrukt wordt.
+
+Activiteiten:
+- Queries gemaakt
+- Oplossingen zoeken

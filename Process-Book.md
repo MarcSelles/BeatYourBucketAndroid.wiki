@@ -37,3 +37,11 @@ Door ziekte opnieuw niet veel kunnen doen. De lijstfragment is wel aangemaakt en
 Activiteiten:
 - Lijst aangemaakt
 - Nieuwe fragment aangemaakt wanneer item ingedrukt wordt
+
+### Zaterdag 17 Januari
+
+Werk ingehaald. Bij drukken op item wordt er een nieuwe tab aangemaakt voor challenges, voltooide challenges en de stand. De lijst van challenges werkt echter nog niet. Dit omdat er een error verschijnt dat de ListView net als het vorige fragment als id android.R.id.list moet heten. Zo heet de ListView echter wel al.
+
+Activiteiten:
+- Tabs aangemaakt
+- Aan ListView gezeten

@@ -29,3 +29,11 @@ De Fragments zijn werkend, alleen moeten er nog Fragments ontstaan wanneer een l
 
 Activiteiten:
 - Fragments bijna af
+
+### Vrijdag 16 Januari
+
+Door ziekte opnieuw niet veel kunnen doen. De lijstfragment is wel aangemaakt en wanneer daarop gedrukt wordt kan er naar een nieuw fragment gegaan worden.
+
+Activiteiten:
+- Lijst aangemaakt
+- Nieuwe fragment aangemaakt wanneer item ingedrukt wordt

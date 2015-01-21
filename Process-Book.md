@@ -53,3 +53,21 @@ Opnieuw werk ingemaakt. Er zijn weer queries gemaakt om de juiste data te verkri
 Activiteiten:
 - Queries gemaakt
 - Oplossingen zoeken
+
+### Maandag 19 Januari
+
+Facebook API begonnen, maar krijg een fout. Er is een uitroepteken voor mijn projecten. Structuur van de API goed begrepen. Verder ook nog aan de navigatie gezeten.
+
+Activiteiten:
+- Facebook API begonnen
+- Structuur API
+- Navigatie
+
+### Dinsdag 20 Januari
+
+Eindelijk de foutmelding van Facebook weg kunnen krijgen. Moet nog wel login implementeren.
+Ook ben ik erachter gekomen dat het gebruik van Tabhost, waar ik erg lang mee bezig geweest ben, beter niet gebruikt kan worden. In plaats daarvan is het gebruik van buttons die gestyled worden een beter idee.
+
+Activiteiten:
+- Navigatie omgooien (Nu werkend)
+- Foutmelding kunnen verwijderen

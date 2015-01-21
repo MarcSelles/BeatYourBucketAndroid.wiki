@@ -66,8 +66,9 @@ Activiteiten:
 ### Dinsdag 20 Januari
 
 Eindelijk de foutmelding van Facebook weg kunnen krijgen. Moet nog wel login implementeren.
-Ook ben ik erachter gekomen dat het gebruik van Tabhost, waar ik erg lang mee bezig geweest ben, beter niet gebruikt kan worden. In plaats daarvan is het gebruik van buttons die gestyled worden een beter idee.
+Ook ben ik erachter gekomen dat het gebruik van Tabhost, waar ik erg lang mee bezig geweest ben, beter niet gebruikt kan worden. In plaats daarvan is het gebruik van buttons die gestyled worden een beter idee. Ook is er een begin gemaakt met het connecten met de database.
 
 Activiteiten:
 - Navigatie omgooien (Nu werkend)
 - Foutmelding kunnen verwijderen
+- Begin connecten

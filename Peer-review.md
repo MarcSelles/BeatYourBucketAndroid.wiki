@@ -1,0 +1,23 @@
+# Peer review door John Wesselingh
+
+### Documentation
+- Names 3
+- Headers 3
+- Comments 1
+
+### Presentation
+- Layout 2
+- Formatting 2
+
+### Algorithms
+- Flow 3
+- Expressions 3
+
+### Structure
+- Decomposition 3
+- Modularization 3
+
+### Opmerkingen
+- De code is goed geordend met goede namen voor de variabelen, soms zouden er wel wat meer
+comments bij mogen. Ik denk ook dat er een risico is op dubbele code als je de JSON gaat inladen
+van de verschillende websites. Verder is de opbouw wel duidelijk.

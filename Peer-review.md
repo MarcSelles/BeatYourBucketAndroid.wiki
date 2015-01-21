@@ -21,3 +21,6 @@
 - De code is goed geordend met goede namen voor de variabelen, soms zouden er wel wat meer
 comments bij mogen. Ik denk ook dat er een risico is op dubbele code als je de JSON gaat inladen
 van de verschillende websites. Verder is de opbouw wel duidelijk.
+
+### Mijn Observaties
+- Snapte de structuur wel in 1 keer

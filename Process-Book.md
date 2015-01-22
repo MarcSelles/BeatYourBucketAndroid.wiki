@@ -72,3 +72,11 @@ Activiteiten:
 - Navigatie omgooien (Nu werkend)
 - Foutmelding kunnen verwijderen
 - Begin connecten
+
+### Woensdag 21 Januari
+
+Facebook login is af. Alleen moet de naam en het FacebookID nog meekomen met de nieuwe intent. Ook wordt er een JSONArray opgehaald van de data die gebruikt moet worden. Deze moet nog wel geparsed worden en in een adapter gezet worden.
+
+Activiteiten:
+- Facebook login werkt
+- JSON opgehaald

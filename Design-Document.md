@@ -4,15 +4,18 @@ Het bedrijf Beat Your Bucket is opgezet door 5 studenten met diverse studies. Vo
 
 ## Wat moet de app doen?
 
-Het Minimum viable product is dat de gebruiker via de app challenges zou kunnen bekijken, toevoegen en voltooien. Daarom is het dus een ‘on-the-go’ app.
-Bestaande bucketlists zouden opgehaald moeten worden uit de server. Vervolgens kunnen er challenges toegevoegd worden aan de bucketlist. Ook moet het mogelijk zijn om de challenges te voltooien, waarbij er een foto gemaakt kan worden met de camera van de smartphone als bewijs.
+Het Minimum viable product is dat de gebruiker via de app challenges zou kunnen bekijken. Daarom is het dus een ‘on-the-go’ app. Een nice-to-have feature zou zijn het toevoegen van bucketlists en het toevoegen en voltooien van challenges.
+Bestaande bucketlists zouden opgehaald moeten worden uit de server. Voor de nice-to-have feature kunnen vervolgens challenges toegevoegd worden aan de bucketlist of kan de bucketlist zelf aangemaakt worden. Ook kan het mogelijk zijn om de challenges te voltooien, waarbij er een foto gemaakt kan worden met de camera van de smartphone als bewijs.
 
 ## Features
 
+MVP:
 - Inloggen via Facebook
 - Bucketlist bekijken (lijst van challenges)
 - Bucketlist bekijken (voltooide challenges van deelnemers)
 - Bucketlist bekijken (scores van deelnemers)
+
+Nice-to-have:
 - Bucketlist aanmaken (+ vrienden toevoegen)
 - Challenge toevoegen
 - Challenge voltooien (direct foto maken)

@@ -80,3 +80,28 @@ Facebook login is af. Alleen moet de naam en het FacebookID nog meekomen met de 
 Activiteiten:
 - Facebook login werkt
 - JSON opgehaald
+
+### Donderdag 22 Januari
+
+Hele dag aan de data uit de database gezeten. Deze kan nu geheel opgehaald worden en wordt ook in een listview gebruikt. Er is echter nog geen link met de facebook id en de challenges moeten ook nog opgehaald worden
+
+Activiteiten:
+- Data uit database in listview
+
+### Vrijdag 23 Januari
+
+Presentatie MVP. Challenges is wel gelukt om op te halen, alleen deze is nog niet gelinkt aan de bucketlist. Verder kan de Facebook id nu overal opgehaald worden en is er een upload scherm. Deze wordt echter nog niet gebruikt.
+
+Activiteiten:
+- Challenges ophalen
+- Facebook id overal op te halen
+- Uploadscherm gemaakt
+
+### Zaterdag 24 Januari
+
+De challenges zijn nu gelinkt aan de gekozen bucketlist. Ook ben ik erachtergekomen dat de Facebook id van de app anders is dat de Facebook id van de website. Hier moet ik hulp bij hebben. Als dit echter niet kan, zal ik gaan werken met het mailadress van de gebruiker. Ook ben ik begonnen met te kijken hoe images van een url naar een listview kunnen worden gezet.
+
+Activiteiten:
+- Link bucketlist/challenges
+- Facebook id is verkeerd
+- Tutorial images door middel van url

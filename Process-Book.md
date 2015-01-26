@@ -105,3 +105,10 @@ Activiteiten:
 - Link bucketlist/challenges
 - Facebook id is verkeerd
 - Tutorial images door middel van url
+
+### Zondag 25 Januari
+
+Gezeten aan een custom listview
+
+Activiteiten:
+- Custom listview aangemaakt

@@ -112,3 +112,12 @@ Gezeten aan een custom listview
 
 Activiteiten:
 - Custom listview aangemaakt
+
+### Maandag 26 Januari
+
+Listview images ingeladen. Layout gemaakt. Listview goed opgezet.
+
+Activiteiten:
+- Images van URL ingeladen in listview
+- Simpele layout gemaakt
+- Listview goed opgezet

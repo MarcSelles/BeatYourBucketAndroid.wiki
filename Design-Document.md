@@ -22,15 +22,13 @@ Nice-to-have:
 
 ## Welke data is er nodig en hoe wordt er aan deze data gekomen?
 
-De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de app. De
-ontwikkelaars van BYB zijn bezig met het maken van een API. Daarmee zal de benodigde data
-opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
+De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de app. De API die hierbij nodig is, wordt zelf door ons gemaakt. Daarmee zal de benodigde data opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
 De data die momenteel in de database gebruikt worden zijn de volgende:
 
 ![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/database.png)
 
 
-Hierbij moet wel opgemerkt worden dat nog niet duidelijk is of ook daadwerkelijk al deze data gebruikt zal worden. Friendships zal er bijvoorbeeld misschien uitgelaten worden, maar hierover zullen de oprichters nog beslissen.
+Hierbij moet wel opgemerkt worden dat niet daadwerkelijk al deze data gebruikt zal worden. Friendships wordt er bijvoorbeeld uitgelaten.
 
 ## Hoe gaat de app er uit komen te zien?
 
@@ -40,20 +38,20 @@ Op het home-scherm zijn foto's of beschrijvingen te zien van afgeronde challenge
 
 Op de bucketlist overzicht pagina kun je een bucketlist uitkiezen waar je informatie van wilt hebben. Op deze bucketlist pagina zijn de challenges te zien die nog gedaan moeten worden. Bovenaan kun je ook naar de voltooide challenges en de stand in de bucketlist.
 
-Op de profiel pagina is je profielfoto te zien met je naam en de mogelijkheid om uit te loggen. Deze pagina is expres simpel gehouden, zodat alleen de noodzakelijke informatie te zien is. Het aanpassen van de profielinformatie kan mogelijk ook nog worden gedaan, maar dit zal als een extra worden beschouwd voor dit project.
+Op de profiel pagina is je profielfoto te zien met je naam en de mogelijkheid om uit te loggen. Deze pagina is expres simpel gehouden, zodat alleen de noodzakelijke informatie te zien is.
 
 ## Welke verschillende delen komen er in de app?
 
 Allereerst moet er ingelogd kunnen worden door middel van Facebook. Hierdoor kan de gebruiker zijn account op.
-Vervolgens komt het bucketlist deel, waarbij bucketlists geselecteerd worden,scores bekeken worden en challenges bekeken of toegevoegd worden. Ten slot komt het voltooi deel. De gebruiker zal door middel van zijn mobiel makkelijk het bewijs kunnen uploaden en hiervoor zijn punten ontvangen.
+Vervolgens komt het bucketlist deel, waarbij bucketlists geselecteerd worden,scores bekeken worden en challenges bekeken worden. Indien de nice-to-have features nog voltooid kunnen worden, kunnen deze challenges ook voltooid worden. De gebruiker zal door middel van zijn mobiel makkelijk het bewijs kunnen uploaden en hiervoor zijn punten ontvangen.
 
 ## Hoe wordt er gewerkt?
 
-Door middel van Eclipse zal de Android app gemaakt worden. Hierbij wordt de programmeertaal Java gebruikt.
+Door middel van Eclipse zal de Android app gemaakt worden. Hierbij wordt de programmeertaal Java gebruikt en de layout in de vorm van xml.
 
 ## Wat zijn mogelijke problemen?
 
-Aangezien de API van Beat Your Bucket in de maak is, zal deze pas later gebruikt kunnen worden. Daarom ligt de focus eerst op de andere delen, zoals bijvoorbeeld het inloggen via Facebook.
+De problemen waar we tegenaan zouden kunnen lopen zijn het inloggen via Facebook, aangezien de app een eigen Facebook id meekrijgt, en het maken van een goede API.
 
 ## Wat voor vergelijkbare materialen zijn er te vinden?
 
@@ -63,9 +61,12 @@ To-do apps zijn iets wat vergelijkbaar, maar aangezien de design van de Beat You
 
 De classes die gebruikt gaan worden zijn:
 - User
-- Bucketlist
-- Challenge (subclass Bucketlist)
-- Completed challenge (subclass Challenge)
+- Bucketlists
+- Challenges (subclass Bucketlist)
+- Voltooide Challenges (subclass Bucketlist)
+- Stand Bucketlist (subclass Bucketlist)
+- Updates challenges
+- (Nice-to-have) Completed challenges (subclass Challenge)
 
 De User omvat de informatie van de gebruiker. Dit zijn de gegevens die door middel van Facebook bemachtigd zijn.
-Een bucketlist bestaat uit een aantal challenges. Deze challenges zijn vervolgens gescheiden tussen wel en niet afgerond. Wanneer er een completed challenge is, bevat deze informatie over hoe de challenge gehaald is, door middel van een tekst of een foto.
+Een bucketlist bestaat uit een aantal challenges. Ook kan gezien worden wat andere gebruikers voltooid hebben in deze bucketlist en wat de stand is. Ook is er een overzicht van voltooide challenges van alle bucketlists waar een gebruiker inzit.

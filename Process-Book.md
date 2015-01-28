@@ -121,3 +121,21 @@ Activiteiten:
 - Images van URL ingeladen in listview
 - Simpele layout gemaakt
 - Listview goed opgezet
+
+### Dinsdag 27 Januari
+
+Design mooier gemaakt. Ook de size van 1 update aangepast. Facebook communicatie gemaakt. Ook profiel pagina gemaakt.
+
+Activiteiten:
+- Design beter gemaakt
+- Size van 1 update
+- Facebook aanmelden klaar
+- Profiel pagina
+
+### Woensdag 28 Januari
+
+Code mooier gemaakt, met weghalen autofunctie comments en overbodige code. Ook te lange regels hersteld. Stand pagina ook voltooid.
+
+Activiteiten:
+- Code opgeschoond
+- Stand pagina voltooid

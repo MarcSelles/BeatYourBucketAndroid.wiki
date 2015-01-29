@@ -34,6 +34,10 @@ Namen zijn gewoon logisch. Niet extra variabele gebruikt.
 
 ## Structuur
 Code is goed in blokken opgedeeld.
+Veel nuttige comments
+
+## Layout
+Duidelijk en consequent qua indentatie ed.
 
 
 ##Code Review 3 door ziekte niet kunnen doen

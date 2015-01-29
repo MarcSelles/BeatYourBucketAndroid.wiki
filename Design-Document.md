@@ -25,14 +25,14 @@ Nice-to-have:
 De data voor de bucketlists, challenges, gebruikers etc. zal nodig zijn voor de app. De API die hierbij nodig is, wordt zelf door ons gemaakt. Daarmee zal de benodigde data opgevraagd kunnen worden en in de app gebruikt kunnen worden. Gebruikersgegevens zullen door middel van Facebook opgehaald worden.
 De data die momenteel in de database gebruikt worden zijn de volgende:
 
-![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/database.png)
+![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/doc/database.png)
 
 
 Hierbij moet wel opgemerkt worden dat niet daadwerkelijk al deze data gebruikt zal worden. Friendships wordt er bijvoorbeeld uitgelaten.
 
 ## Hoe gaat de app er uit komen te zien?
 
-![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/Images/schets.jpg)
+![](https://github.com/MarcSelles/BeatYourBucketAndroid/raw/master/doc/schets.jpg)
 
 Op het home-scherm zijn foto's of beschrijvingen te zien van afgeronde challenges uit je bucketlists. Een soort newsfeed. Onder zijn 3 knoppen zichtbaar, waarbij de middelste de home-pagina is en daarom al ingedrukt is. Met de linkerknop kom je naar je bucketlist overzicht en met de rechterknop naar je profiel.
 

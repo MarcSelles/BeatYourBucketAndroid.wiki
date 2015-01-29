@@ -24,3 +24,13 @@ van de verschillende websites. Verder is de opbouw wel duidelijk.
 
 ### Mijn Observaties
 - Snapte de structuur wel in 1 keer
+
+## Code review 2 door Casper Broertjes
+### Comments
+Goede comments, alleen bij lange comments kan er beter /* gebruikt worden.
+
+## Namen
+Namen zijn gewoon logisch. Niet extra variabele gebruikt.
+
+## Structuur
+Code is goed in blokken opgedeeld.

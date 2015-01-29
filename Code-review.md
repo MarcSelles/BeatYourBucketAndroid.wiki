@@ -34,3 +34,6 @@ Namen zijn gewoon logisch. Niet extra variabele gebruikt.
 
 ## Structuur
 Code is goed in blokken opgedeeld.
+
+
+##Code Review 3 door ziekte niet kunnen doen
